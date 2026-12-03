@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRAINY – Memory Challenge</title>
+  <!-- Liaison avec le fichier CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Liaison avec le fichier JavaScript (defer = chargé après la page) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- En-tête : titre du jeu -->
+  <header>
+    <h1>🧠 BRAINY</h1>
+    <p class="subtitle">Memory Challenge</p>
+  </header>
+
+  <main>
+    <!-- Section des informations : mouvements, temps, paires -->
+    <section class="stats">
+      <div class="stat-box">
+        <span class="stat-label">Moves</span>
+        <span class="stat-value" id="moves">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Timer</span>
+        <span class="stat-value" id="timer">00:00</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Paires</span>
+        <span class="stat-value" id="pairs">0 / 8</span>
+      </div>
+    </section>
+
+    <!-- Section du jeu : les 16 cartes seront créées par JavaScript -->
+    <section class="board" id="board"></section>
+
+    <!-- Bouton pour recommencer -->
+    <button class="btn" id="restart-btn">🔄 Restart</button>
+
+    <!-- Section d'aide : raccourcis clavier -->
+    <section class="help">
+      <h2>⌨️ Raccourcis clavier</h2>
+      <p><kbd>R</kbd> Recommencer la partie</p>
+      <p><kbd>Esc</kbd> Fermer le message de victoire</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projet universitaire HTML, CSS et JavaScript</p>
+  </footer>
+
+  <!-- Message de victoire (caché au départ avec la classe "hidden") -->
+  <div class="overlay hidden" id="victory">
+    <div class="victory-box">
+      <h2>🎉 Bravo !</h2>
+      <p id="victory-text"></p>
+      <button class="btn" id="play-again-btn">Rejouer</button>
+      <p class="small">Appuie sur Esc pour fermer</p>
+    </div>
+  </div>
+
+</body>
+</html>
